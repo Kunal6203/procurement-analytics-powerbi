@@ -1,0 +1,61 @@
+supplier_id,supplier_name,category,state
+SUP001,Supplier 001,Wheat & Flour,Uttar Pradesh
+SUP002,Supplier 002,Wheat & Flour,Bihar
+SUP003,Supplier 003,Wheat & Flour,Gujarat
+SUP004,Supplier 004,Wheat & Flour,Uttar Pradesh
+SUP005,Supplier 005,Wheat & Flour,Uttar Pradesh
+SUP006,Supplier 006,Wheat & Flour,Madhya Pradesh
+SUP007,Supplier 007,Wheat & Flour,Bihar
+SUP008,Supplier 008,Wheat & Flour,Maharashtra
+SUP009,Supplier 009,Wheat & Flour,Gujarat
+SUP010,Supplier 010,Wheat & Flour,Punjab
+SUP011,Supplier 011,Wheat & Flour,Maharashtra
+SUP012,Supplier 012,Wheat & Flour,Madhya Pradesh
+SUP013,Supplier 013,Rice,Haryana
+SUP014,Supplier 014,Rice,Bihar
+SUP015,Supplier 015,Rice,Uttar Pradesh
+SUP016,Supplier 016,Rice,Maharashtra
+SUP017,Supplier 017,Rice,Madhya Pradesh
+SUP018,Supplier 018,Rice,Bihar
+SUP019,Supplier 019,Rice,Maharashtra
+SUP020,Supplier 020,Rice,Maharashtra
+SUP021,Supplier 021,Rice,Gujarat
+SUP022,Supplier 022,Rice,Haryana
+SUP023,Supplier 023,Rice,Madhya Pradesh
+SUP024,Supplier 024,Rice,Haryana
+SUP025,Supplier 025,Pulses,Haryana
+SUP026,Supplier 026,Pulses,Punjab
+SUP027,Supplier 027,Pulses,Haryana
+SUP028,Supplier 028,Pulses,Gujarat
+SUP029,Supplier 029,Pulses,Madhya Pradesh
+SUP030,Supplier 030,Pulses,Punjab
+SUP031,Supplier 031,Pulses,Madhya Pradesh
+SUP032,Supplier 032,Pulses,Rajasthan
+SUP033,Supplier 033,Pulses,Bihar
+SUP034,Supplier 034,Pulses,Haryana
+SUP035,Supplier 035,Pulses,Maharashtra
+SUP036,Supplier 036,Pulses,Uttar Pradesh
+SUP037,Supplier 037,Edible Oil,Madhya Pradesh
+SUP038,Supplier 038,Edible Oil,Madhya Pradesh
+SUP039,Supplier 039,Edible Oil,Rajasthan
+SUP040,Supplier 040,Edible Oil,Rajasthan
+SUP041,Supplier 041,Edible Oil,Madhya Pradesh
+SUP042,Supplier 042,Edible Oil,Bihar
+SUP043,Supplier 043,Edible Oil,Maharashtra
+SUP044,Supplier 044,Edible Oil,Uttar Pradesh
+SUP045,Supplier 045,Edible Oil,Punjab
+SUP046,Supplier 046,Edible Oil,Rajasthan
+SUP047,Supplier 047,Edible Oil,Madhya Pradesh
+SUP048,Supplier 048,Edible Oil,Haryana
+SUP049,Supplier 049,Packaging,Madhya Pradesh
+SUP050,Supplier 050,Packaging,Punjab
+SUP051,Supplier 051,Packaging,Bihar
+SUP052,Supplier 052,Packaging,Bihar
+SUP053,Supplier 053,Packaging,Uttar Pradesh
+SUP054,Supplier 054,Packaging,Uttar Pradesh
+SUP055,Supplier 055,Packaging,Madhya Pradesh
+SUP056,Supplier 056,Packaging,Gujarat
+SUP057,Supplier 057,Packaging,Gujarat
+SUP058,Supplier 058,Packaging,Uttar Pradesh
+SUP059,Supplier 059,Packaging,Rajasthan
+SUP060,Supplier 060,Packaging,Gujarat

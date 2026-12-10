@@ -1,0 +1,181 @@
+item,month,benchmark_price_inr
+Wheat Grain,2025-01,28.17
+Wheat Grain,2025-02,28.46
+Wheat Grain,2025-03,28.4
+Wheat Grain,2025-04,28.01
+Wheat Grain,2025-05,27.44
+Wheat Grain,2025-06,26.86
+Wheat Grain,2025-07,26.45
+Wheat Grain,2025-08,26.37
+Wheat Grain,2025-09,26.65
+Wheat Grain,2025-10,27.27
+Wheat Grain,2025-11,28.07
+Wheat Grain,2025-12,28.89
+Wheat Grain,2026-01,29.52
+Wheat Grain,2026-02,29.82
+Wheat Grain,2026-03,29.75
+Wheat Grain,2026-04,29.34
+Wheat Grain,2026-05,28.73
+Wheat Grain,2026-06,28.12
+Wheat Flour,2025-01,33.5
+Wheat Flour,2025-02,34.29
+Wheat Flour,2025-03,35.31
+Wheat Flour,2025-04,36.33
+Wheat Flour,2025-05,37.12
+Wheat Flour,2025-06,37.48
+Wheat Flour,2025-07,37.37
+Wheat Flour,2025-08,36.85
+Wheat Flour,2025-09,36.09
+Wheat Flour,2025-10,35.32
+Wheat Flour,2025-11,34.81
+Wheat Flour,2025-12,34.71
+Wheat Flour,2026-01,35.11
+Wheat Flour,2026-02,35.93
+Wheat Flour,2026-03,36.99
+Wheat Flour,2026-04,38.06
+Wheat Flour,2026-05,38.87
+Wheat Flour,2026-06,39.25
+Basmati Rice,2025-01,87.7
+Basmati Rice,2025-02,90.29
+Basmati Rice,2025-03,92.38
+Basmati Rice,2025-04,93.5
+Basmati Rice,2025-05,93.42
+Basmati Rice,2025-06,92.26
+Basmati Rice,2025-07,90.42
+Basmati Rice,2025-08,88.47
+Basmati Rice,2025-09,87.05
+Basmati Rice,2025-10,86.62
+Basmati Rice,2025-11,87.41
+Basmati Rice,2025-12,89.31
+Basmati Rice,2026-01,91.91
+Basmati Rice,2026-02,94.61
+Basmati Rice,2026-03,96.78
+Basmati Rice,2026-04,97.93
+Basmati Rice,2026-05,97.84
+Basmati Rice,2026-06,96.61
+Non-Basmati Rice,2025-01,41.28
+Non-Basmati Rice,2025-02,40.55
+Non-Basmati Rice,2025-03,40.25
+Non-Basmati Rice,2025-04,40.51
+Non-Basmati Rice,2025-05,41.3
+Non-Basmati Rice,2025-06,42.47
+Non-Basmati Rice,2025-07,43.75
+Non-Basmati Rice,2025-08,44.83
+Non-Basmati Rice,2025-09,45.48
+Non-Basmati Rice,2025-10,45.55
+Non-Basmati Rice,2025-11,45.08
+Non-Basmati Rice,2025-12,44.22
+Non-Basmati Rice,2026-01,43.26
+Non-Basmati Rice,2026-02,42.49
+Non-Basmati Rice,2026-03,42.17
+Non-Basmati Rice,2026-04,42.43
+Non-Basmati Rice,2026-05,43.26
+Non-Basmati Rice,2026-06,44.47
+Chana,2025-01,59.37
+Chana,2025-02,60.79
+Chana,2025-03,62.61
+Chana,2025-04,64.41
+Chana,2025-05,65.77
+Chana,2025-06,66.4
+Chana,2025-07,66.18
+Chana,2025-08,65.23
+Chana,2025-09,63.87
+Chana,2025-10,62.53
+Chana,2025-11,61.63
+Chana,2025-12,61.49
+Chana,2026-01,62.22
+Chana,2026-02,63.7
+Chana,2026-03,65.59
+Chana,2026-04,67.46
+Chana,2026-05,68.88
+Chana,2026-06,69.52
+Moong,2025-01,94.71
+Moong,2025-02,97.51
+Moong,2025-03,99.75
+Moong,2025-04,100.94
+Moong,2025-05,100.84
+Moong,2025-06,99.57
+Moong,2025-07,97.58
+Moong,2025-08,95.48
+Moong,2025-09,93.95
+Moong,2025-10,93.51
+Moong,2025-11,94.38
+Moong,2025-12,96.44
+Moong,2026-01,99.26
+Moong,2026-02,102.17
+Moong,2026-03,104.5
+Moong,2026-04,105.73
+Moong,2026-05,105.6
+Moong,2026-06,104.26
+Soybean Oil,2025-01,144.44
+Soybean Oil,2025-02,147.59
+Soybean Oil,2025-03,147.52
+Soybean Oil,2025-04,144.36
+Soybean Oil,2025-05,139.1
+Soybean Oil,2025-06,133.26
+Soybean Oil,2025-07,128.57
+Soybean Oil,2025-08,126.44
+Soybean Oil,2025-09,127.61
+Soybean Oil,2025-10,131.93
+Soybean Oil,2025-11,138.42
+Soybean Oil,2025-12,145.48
+Soybean Oil,2026-01,151.37
+Soybean Oil,2026-02,154.64
+Soybean Oil,2026-03,154.54
+Soybean Oil,2026-04,151.21
+Soybean Oil,2026-05,145.67
+Soybean Oil,2026-06,139.54
+Mustard Oil,2025-01,154.31
+Mustard Oil,2025-02,147.93
+Mustard Oil,2025-03,142.21
+Mustard Oil,2025-04,138.85
+Mustard Oil,2025-05,138.95
+Mustard Oil,2025-06,142.67
+Mustard Oil,2025-07,149.18
+Mustard Oil,2025-08,156.94
+Mustard Oil,2025-09,164.01
+Mustard Oil,2025-10,168.65
+Mustard Oil,2025-11,169.76
+Mustard Oil,2025-12,167.18
+Mustard Oil,2026-01,161.72
+Mustard Oil,2026-02,155.0
+Mustard Oil,2026-03,148.98
+Mustard Oil,2026-04,145.44
+Mustard Oil,2026-05,145.52
+Mustard Oil,2026-06,149.38
+Poly Packaging Film,2025-01,190.78
+Poly Packaging Film,2025-02,187.14
+Poly Packaging Film,2025-03,183.09
+Poly Packaging Film,2025-04,179.91
+Poly Packaging Film,2025-05,178.67
+Poly Packaging Film,2025-06,179.91
+Poly Packaging Film,2025-07,183.52
+Poly Packaging Film,2025-08,188.75
+Poly Packaging Film,2025-09,194.39
+Poly Packaging Film,2025-10,199.14
+Poly Packaging Film,2025-11,201.91
+Poly Packaging Film,2025-12,202.14
+Poly Packaging Film,2026-01,199.94
+Poly Packaging Film,2026-02,196.09
+Poly Packaging Film,2026-03,191.81
+Poly Packaging Film,2026-04,188.45
+Poly Packaging Film,2026-05,187.11
+Poly Packaging Film,2026-06,188.38
+Jute Bags,2025-01,97.29
+Jute Bags,2025-02,99.46
+Jute Bags,2025-03,100.55
+Jute Bags,2025-04,100.35
+Jute Bags,2025-05,99.02
+Jute Bags,2025-06,97.0
+Jute Bags,2025-07,94.94
+Jute Bags,2025-08,93.48
+Jute Bags,2025-09,93.14
+Jute Bags,2025-10,94.11
+Jute Bags,2025-11,96.24
+Jute Bags,2025-12,99.08
+Jute Bags,2026-01,101.96
+Jute Bags,2026-02,104.22
+Jute Bags,2026-03,105.33
+Jute Bags,2026-04,105.11
+Jute Bags,2026-05,103.7
+Jute Bags,2026-06,101.56
